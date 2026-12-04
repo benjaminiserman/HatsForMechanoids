@@ -7,7 +7,7 @@
         </mods>
         <match Class="PatchOperationAdd">
             <xpath>
-                /Defs/BodyDef[defName="Mech_Cyclops"]/corePart/parts/li[def="MechanicalNeck"]/parts/li[def="MechanicalHead"]/groups</xpath>
+                /Defs/BodyDef[defName="Cyclops" or defName="Mech_Cyclops"]/corePart/parts/li[def="MechanicalNeck"]/parts/li[def="MechanicalHead"]/groups</xpath>
             <value>
                 <li>UpperHead</li>
                 <li>FullHead</li>
