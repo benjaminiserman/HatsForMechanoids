@@ -4,6 +4,10 @@
     <HatsForMechanoids.HatWearerDef>
         <defName>Mech_Cyclops</defName>
         <zOffset>0.75</zOffset>
+        <north><zOffset>-0.12</zOffset></north>
+        <east><zOffset>-0.06</zOffset></east>
+        <south><zOffset>-0.12</zOffset></south>
+        <west><zOffset>-0.06</zOffset></west>
     </HatsForMechanoids.HatWearerDef>
 
 </Defs>

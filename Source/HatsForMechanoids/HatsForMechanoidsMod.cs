@@ -26,7 +26,7 @@ namespace HatsForMechanoids
             }
 
             var harmony = new Harmony(ModId);
-            harmony.PatchAll();
+            harmony.PatchAll(typeof(HatsForMechanoidsMod).Assembly);
             TargetingParameters_ForForceWear_Validator.Apply(harmony);
             DynamicPawnRenderNodeSetup_Apparel_ProcessApparel.Apply(harmony);
             PawnRenderNode_Apparel_GraphicsFor.Apply(harmony);
